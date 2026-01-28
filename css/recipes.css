@@ -1,0 +1,13 @@
+.recipe-main-heading{
+    display: flex;
+    align-items: center;
+    background-color: #f1f1ef;
+   padding-right: 250px;
+    padding-left: 250px;
+
+}
+.recipes-image-card{
+    display: flex;
+    align-items: center;
+    
+}
